@@ -108,7 +108,7 @@ let carrinhoDeCompras = {
         quantidade: 200
     }
 }
-console.log ("Produto 1: "+carrinhoDeCompras.id1.produto.nome);
+console.log("Produto 1: "+carrinhoDeCompras.id1.produto.nome);
 console.log("Preço do produto 2: R$"+carrinhoDeCompras.id2.produto.preco);
 
 
@@ -207,7 +207,8 @@ let Guerreiro2 = new Guerreiro ("Lancelot");
 
 Guerreiro1.atacar();
 Guerreiro2.atacar();
-*/
+
+
 
 let pessoa = {
     nome: "Emanuelle",
@@ -217,8 +218,35 @@ function apresentar(){
     let idade = 2025 - this.anoNascimento;
     return "Olá, meu nome é "+this.nome+" e eu tenho "+idade+" anos."
 }
-
 pessoa.apresentar = apresentar;
 console.log(pessoa.apresentar());
 
 
+let carro = {
+marca: "Honda",
+modelo: "Civic",
+ano: 2022
+};
+for (let atributo in carro){
+    console.log(atributo+": "+carro[atributo]);
+}
+
+
+let livro = {
+    titulo: "1984",
+    autor: "George Orwell",
+    paginas: 328
+};
+console.log(Object.keys(livro));
+console.log(Object.values(livro));
+console.log(Object.entries(livro));
+
+
+let configuracoes = {
+    status: "ativo"
+};
+Object.freeze(configuracoes);
+configuracoes.status = "Inativo";
+configuracoes.versao = 1.0;
+console.log(configuracoes);
+*/
